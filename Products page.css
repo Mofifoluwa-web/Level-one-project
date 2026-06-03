@@ -1,0 +1,205 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.Nav {
+    background-color: #343434;
+    padding: 10px 20px;
+    padding-top: 20px;
+    align-items: center;
+}
+
+.NavBar {
+    background-color: #1d1d1d;
+}
+
+.Nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+
+.Navlinks {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+    padding-top: 25px;
+}
+
+.Navlinks li a {
+    text-decoration: none;
+    color: white;
+    align-items: center;
+}
+
+.Icons-path {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+}
+
+.Daily-deals {
+    align-items: center;
+}
+
+/* Sec2 */
+.Three-features {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fafafa;
+    padding: 30px 40px;
+    border-radius: 10px;
+    margin: 20px 40px;
+    border: 1px solid #dddddd;
+}
+
+.Home-Products-Power {
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    padding: 20px 20px;
+    border: 1px solid #f1f1f1;
+    align-items: center;
+}
+
+.Home-Products {
+    display: flex;
+    gap: 30px;
+}
+
+.Home a {
+    text-decoration: none;
+    color: black;
+}
+
+.Products a {
+    text-decoration: none;
+    color: black;
+}
+
+.Power a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Shopping Options */
+.Shopping-Options {
+    padding: 20px 20px;
+    width: 25%;
+}
+
+.Checkboxes {
+    padding: 0px 20px;
+    width: 25%;
+}
+
+.Shop-by-price {
+    width: 25%;
+    padding: 20px 20px;
+}
+
+/* New Arrival */
+.New-Arrival {
+    display: flex;
+    position: absolute;
+    top: 400px;
+    left: 350px;
+    gap: 15px;
+}
+
+/* NewArrival2 */
+.New-Arrival2 {
+    display: flex;
+    position: absolute;
+    top: 900px;
+    left: 350px;
+    gap: 15px;
+}
+
+/* New Arrival3 */
+.New-Arrival3 {
+    display: flex;
+    position: absolute;
+    top: 1400px;
+    left: 350px;
+    gap: 15px;
+}
+
+/* New Arrival4 */
+.New-Arrival4 {
+    display: flex;
+    position: absolute;
+    top: 1900px;
+    left: 350px;
+    gap: 15px;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 1250px;
+    /* padding: 10px 20px; */
+}
+
+.Follow-us {
+    background-color: #191919;
+    padding: 20px 20px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Download-oraimo-app {
+    display: flex;
+    gap: 90px;
+}
+
+.oraimo-app {
+    display: flex;
+    gap: 10px;
+}
+
+.icons {
+    gap: 55px;
+}
+
+.footer-bg {
+    background-color: black;
+}
+
+.Subscribe {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.placeholder {
+    padding: 15px 60px;
+    border-radius: 30px;
+    background-color: white;
+}
+
+.Customer-Service {
+    margin-top: 50px;
+    color: white;
+    padding: 10px 20px;
+    /* gap: 90px; */
+}
+
+.customer {
+    margin-bottom: 15px;
+
+}
+
+.service-hrs {
+    margin-bottom: 20px;
+    color: #a1a6ae;
+}
+
+.footer-links {
+    display: flex;
+}
